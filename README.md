@@ -2,6 +2,41 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Frontend Hosting Environment Variables
+
+This frontend uses one environment variable:
+
+- `REACT_APP_SPRING_API_URL`: Base URL of your backend API.
+
+Example value:
+
+```env
+REACT_APP_SPRING_API_URL=https://your-backend-domain.com
+```
+
+Important notes for Create React App:
+
+- Variable names must start with `REACT_APP_`.
+- Values are injected at build time, not runtime.
+- If you change environment variables on your hosting platform, trigger a new deploy/rebuild.
+
+### Local Development
+
+1. Copy `.env.example` to `.env`.
+2. Set `REACT_APP_SPRING_API_URL` to your local backend URL.
+3. Start the app with `npm start`.
+
+### Production Hosting
+
+Set `REACT_APP_SPRING_API_URL` in your hosting provider's environment variables, then redeploy.
+
+Examples:
+
+- Vercel: Project Settings -> Environment Variables
+- Netlify: Site Configuration -> Environment Variables
+- Render: Service -> Environment
+- Azure Static Web Apps: Configuration -> Application settings
+
 ## Available Scripts
 
 In the project directory, you can run:
